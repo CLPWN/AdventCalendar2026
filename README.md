@@ -7,7 +7,7 @@
 | 12/09 | rentarou | ショルダーハック対策 |
 | 12/10 | | [TypeScript型システムのチューリング完全性](./12-10/ts_turing_complite.md) |
 | 12/11 | | 情報セキュリティに関する事件と社会的影響 |
-| 12/12 | | Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた |
+| 12/12 | | [Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた](./12-12/article.md) |
 | 12/13 | hub | Java Deserialize Tomcat CVE-2025-24813 |
 | 12/14 | そら | C++でpwntoolsつくろうとしてみたかった |
 | 12/15 | そにどり | ELFのパッカー作ってみた |
