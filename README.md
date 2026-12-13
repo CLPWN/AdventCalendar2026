@@ -8,7 +8,7 @@
 | 12/10 | | [TypeScript型システムのチューリング完全性](./12-10/ts_turing_complite.md) |
 | 12/11 | | [情報セキュリティに関する事件と社会的影響](./12-11/advent_calendar.md) |
 | 12/12 | | [Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた](./12-12/article.md) |
-| 12/13 | hub | Java Deserialize Tomcat CVE-2025-24813 |
+| 12/13 | hub | [CVE-2025-24813 — Vulnerability of Tomcat & Deserialization RCE](./12-13/article.md) |
 | 12/14 | そら | C++でpwntoolsつくろうとしてみたかった |
 | 12/15 | そにどり | ELFのパッカー作ってみた |
 | 12/16 | | (TBA) |
