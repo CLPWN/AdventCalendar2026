@@ -10,10 +10,10 @@
 | 12/12 | | [Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた](./12-12/article.md) |
 | 12/13 | hub | [CVE-2025-24813 — Vulnerability of Tomcat & Deserialization RCE](./12-13/article.md) |
 | 12/14 | そら | C++でpwntoolsつくろうとしてみたかった |
-| 12/15 | そにどり | ELFのパッカー作ってみた |
+| 12/15 | そにどり | [ELFのパッカー作ってみた](./12-15/packer.md) |
 | 12/16 | | (TBA) |
 | 12/17 | | iframeとオリジンの話 |
-| 12/18 | | (TBA) |
+| 12/18 | | AES暗号の問題を解いてみた |
 | 12/19 | | (TBA) |
 | 12/20 | | Rustの借用チェッカの仕組みについて |
 | 12/21 | 炬燵之亀 | CTF解答AIエージェント環境を作ってみた |
