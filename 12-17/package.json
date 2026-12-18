@@ -1,0 +1,16 @@
+{
+  "name": "origin-api-lab",
+  "version": "1.0.0",
+  "description": "Measure URL and document origins in three local frame contexts.",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "measure": "node measure.mjs",
+    "measure:storage": "node storage.mjs",
+    "table": "node table.mjs"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

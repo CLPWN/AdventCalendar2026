@@ -1,0 +1,44 @@
+{
+  "runId": "20261217T121217022Z-0b1dece4",
+  "startedAt": "2026-12-17T12:12:17.022Z",
+  "browser": "Chrome Headless Shell",
+  "browserVersion": "148.0.7778.96",
+  "playwrightVersion": "1.60.0",
+  "nodeVersion": "v22.23.2",
+  "parentHref": "http://127.0.0.1:34569/",
+  "sandbox": "allow-scripts",
+  "comparisonReference": 1,
+  "events": [
+    {
+      "message": 1,
+      "afterReload": false,
+      "url": "http://127.0.0.1:34569/",
+      "origin": "null",
+      "sameSource": true,
+      "sameOrigin": true,
+      "opaque": true,
+      "sourceIsFrameA": true
+    },
+    {
+      "message": 2,
+      "afterReload": false,
+      "url": "http://127.0.0.1:34569/",
+      "origin": "null",
+      "sameSource": true,
+      "sameOrigin": true,
+      "opaque": true,
+      "sourceIsFrameA": true
+    },
+    {
+      "message": 3,
+      "afterReload": true,
+      "url": "http://127.0.0.1:34569/",
+      "origin": "null",
+      "sameSource": true,
+      "sameOrigin": false,
+      "opaque": true,
+      "sourceIsFrameA": true
+    }
+  ],
+  "firstSourceWhenReadAfterReload": null
+}

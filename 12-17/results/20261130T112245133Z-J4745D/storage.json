@@ -1,0 +1,66 @@
+{
+  "startedAt": "2026-11-30T11:22:45.133Z",
+  "playwrightVersion": "1.60.0",
+  "standard": {
+    "browserVersion": "148.0.7778.96",
+    "disabledList": "--disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion",
+    "partitioningInDisabledList": true,
+    "cases": [
+      {
+        "topUrl": "https://a.test/top",
+        "middleUrl": "https://a.test/middle",
+        "leafUrl": "https://a.test/leaf",
+        "leaf": {
+          "origin": "https://a.test",
+          "sameOriginAsTop": true,
+          "valueBeforeWrite": "blue",
+          "valueAfterWrite": "green"
+        },
+        "topAfterWrite": "green"
+      },
+      {
+        "topUrl": "https://a.test/top",
+        "middleUrl": "https://b.test/middle",
+        "leafUrl": "https://a.test/leaf",
+        "leaf": {
+          "origin": "https://a.test",
+          "sameOriginAsTop": true,
+          "valueBeforeWrite": "blue",
+          "valueAfterWrite": "green"
+        },
+        "topAfterWrite": "green"
+      }
+    ]
+  },
+  "adjusted": {
+    "browserVersion": "148.0.7778.96",
+    "disabledList": "--disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion",
+    "partitioningInDisabledList": false,
+    "cases": [
+      {
+        "topUrl": "https://a.test/top",
+        "middleUrl": "https://a.test/middle",
+        "leafUrl": "https://a.test/leaf",
+        "leaf": {
+          "origin": "https://a.test",
+          "sameOriginAsTop": true,
+          "valueBeforeWrite": "blue",
+          "valueAfterWrite": "green"
+        },
+        "topAfterWrite": "green"
+      },
+      {
+        "topUrl": "https://a.test/top",
+        "middleUrl": "https://b.test/middle",
+        "leafUrl": "https://a.test/leaf",
+        "leaf": {
+          "origin": "https://a.test",
+          "sameOriginAsTop": true,
+          "valueBeforeWrite": null,
+          "valueAfterWrite": "green"
+        },
+        "topAfterWrite": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "parent",
+    "status": "pass",
+    "differences": []
+  },
+  {
+    "id": "sandboxed-frame",
+    "status": "pass",
+    "differences": []
+  },
+  {
+    "id": "blank-frame",
+    "status": "pass",
+    "differences": []
+  }
+]

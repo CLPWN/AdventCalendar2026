@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Origin API の検証</title>
+</head>
+<body>
+  <h1 id="served-document">Origin API の検証</h1>
+  <script>
+    if (self === top) {
+      const sandboxedFrame = document.createElement('iframe');
+      sandboxedFrame.id = 'sandboxed-frame';
+      sandboxedFrame.title = 'A 同じURLのsandbox付きiframe';
+      sandboxedFrame.setAttribute('sandbox', 'allow-scripts');
+      sandboxedFrame.src = location.href;
+      document.body.append(sandboxedFrame);
+
+      const blankFrame = document.createElement('iframe');
+      blankFrame.id = 'blank-frame';
+      blankFrame.title = 'B 初期about:blankのiframe';
+      document.body.append(blankFrame);
+    }
+  </script>
+</body>
+</html>

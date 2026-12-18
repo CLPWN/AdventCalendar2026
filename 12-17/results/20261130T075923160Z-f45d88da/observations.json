@@ -1,0 +1,99 @@
+{
+  "runId": "20261130T075923160Z-f45d88da",
+  "startedAt": "2026-11-30T07:59:23.160Z",
+  "environment": {
+    "os": {
+      "platform": "linux",
+      "release": "5.15.167.4-microsoft-standard-WSL2",
+      "version": "#1 SMP Tue Nov 5 00:21:55 UTC 2024",
+      "arch": "x64"
+    },
+    "nodeVersion": "v22.23.2",
+    "playwrightVersion": "1.60.0",
+    "browserType": "chromium",
+    "browserSource": "Playwright bundled headless shell",
+    "browserVersion": "148.0.7778.96",
+    "headless": true,
+    "chromiumSandbox": true
+  },
+  "parentHref": "http://127.0.0.1:33311/",
+  "errors": [],
+  "cases": [
+    {
+      "id": "parent",
+      "label": "親自身",
+      "servedDocumentMarker": true,
+      "support": {
+        "originType": "function",
+        "fromType": "function",
+        "isSameOriginType": "function",
+        "opaqueGetterType": "function"
+      },
+      "values": {
+        "href": "http://127.0.0.1:33311/",
+        "locationOrigin": "http://127.0.0.1:33311",
+        "selfOrigin": "http://127.0.0.1:33311",
+        "urlOpaque": false,
+        "documentOpaque": false,
+        "urlSameAsParent": true,
+        "documentSameAsParent": true,
+        "urlSameAsDocument": true
+      }
+    },
+    {
+      "id": "sandboxed-frame",
+      "label": "A 同じURL、sandboxあり",
+      "iframeAttributes": {
+        "id": "sandboxed-frame",
+        "src": "http://127.0.0.1:33311/",
+        "srcdoc": null,
+        "sandbox": "allow-scripts"
+      },
+      "servedDocumentMarker": true,
+      "support": {
+        "originType": "function",
+        "fromType": "function",
+        "isSameOriginType": "function",
+        "opaqueGetterType": "function"
+      },
+      "values": {
+        "href": "http://127.0.0.1:33311/",
+        "locationOrigin": "http://127.0.0.1:33311",
+        "selfOrigin": "null",
+        "urlOpaque": false,
+        "documentOpaque": true,
+        "urlSameAsParent": true,
+        "documentSameAsParent": false,
+        "urlSameAsDocument": false
+      }
+    },
+    {
+      "id": "blank-frame",
+      "label": "B 初期 `about:blank`",
+      "iframeAttributes": {
+        "id": "blank-frame",
+        "src": null,
+        "srcdoc": null,
+        "sandbox": null
+      },
+      "servedDocumentMarker": false,
+      "support": {
+        "originType": "function",
+        "fromType": "function",
+        "isSameOriginType": "function",
+        "opaqueGetterType": "function"
+      },
+      "values": {
+        "href": "about:blank",
+        "locationOrigin": "null",
+        "selfOrigin": "http://127.0.0.1:33311",
+        "urlOpaque": true,
+        "documentOpaque": false,
+        "urlSameAsParent": false,
+        "documentSameAsParent": true,
+        "urlSameAsDocument": false
+      }
+    }
+  ],
+  "serverUrl": "http://127.0.0.1:33311/"
+}

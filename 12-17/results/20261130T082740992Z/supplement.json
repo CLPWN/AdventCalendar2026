@@ -1,0 +1,60 @@
+{
+  "startedAt": "2026-11-30T08:27:40.992Z",
+  "runId": "20261130T082740992Z",
+  "browserVersion": "148.0.7778.96",
+  "browser": "Playwright Chromium Headless Shell",
+  "parentHref": "http://127.0.0.1:41349/",
+  "frames": {
+    "parent": {
+      "href": "http://127.0.0.1:41349/",
+      "locationOrigin": "http://127.0.0.1:41349",
+      "selfOrigin": "http://127.0.0.1:41349",
+      "urlOpaque": false,
+      "documentOpaque": false,
+      "urlSameAsParent": true,
+      "documentSameAsParent": true,
+      "urlSameAsDocument": true
+    },
+    "A": {
+      "href": "http://127.0.0.1:41349/",
+      "locationOrigin": "http://127.0.0.1:41349",
+      "selfOrigin": "null",
+      "urlOpaque": false,
+      "documentOpaque": true,
+      "urlSameAsParent": true,
+      "documentSameAsParent": false,
+      "urlSameAsDocument": false
+    },
+    "B": {
+      "href": "about:blank",
+      "locationOrigin": "null",
+      "selfOrigin": "http://127.0.0.1:41349",
+      "urlOpaque": true,
+      "documentOpaque": false,
+      "urlSameAsParent": false,
+      "documentSameAsParent": true,
+      "urlSameAsDocument": false
+    }
+  },
+  "sandboxIdentity": {
+    "selfOrigin": "null",
+    "objectString": "[object Origin]",
+    "fromSerialized": "TypeError",
+    "aOpaque": true,
+    "newOpaque": true,
+    "sameDocument": true,
+    "sameAsNew": false
+  },
+  "windowPostMessageFromA": {
+    "serialized": [
+      "null",
+      "null"
+    ],
+    "opaque": true,
+    "sameSender": true
+  },
+  "messagePort": {
+    "isTrusted": true,
+    "extraction": "TypeError"
+  }
+}
