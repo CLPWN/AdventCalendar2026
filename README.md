@@ -9,7 +9,7 @@
 | 12/11 | | [情報セキュリティに関する事件と社会的影響](./12-11/advent_calendar.md) |
 | 12/12 | | [Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた](./12-12/article.md) |
 | 12/13 | hub | [CVE-2025-24813 — Vulnerability of Tomcat & Deserialization RCE](./12-13/article.md) |
-| 12/14 | そら | C++でpwntoolsつくろうとしてみたかった |
+| 12/14 | そら | [C++でpwnライブラリを作ってみた](./12-14/article.md) |
 | 12/15 | そにどり | [ELFのパッカー作ってみた](./12-15/packer.md) |
 | 12/16 | | [個人情報の価値を薄めることによるクラッキング被害の抑制](./12-16/itamepurin.md) |
 | 12/17 | | [同じ URL なのに別オリジン、違う URL なのに同一オリジン？　iframe で試す Origin API](./12-17/article.md) |
