@@ -18,7 +18,7 @@
 | 12/20 | | Rustの借用チェッカの仕組みについて |
 | 12/21 | 炬燵之亀 | [CTF解答AIエージェントを作るための環境を作ってみた！（ほぼポエム）](./12-21/Advent_Calendar.md) |
 | 12/22 | losec | [リバースエンジニアリングと脅威インテリジェンスの話](./12-22/AdventCalendar.md) |
-| 12/23 | glangzel | FPGA+RISC-V+RTOSから遡って学ぶ低レイヤ |
+| 12/23 | glangzel | [FPGA+RISC-V+RTOSから遡って学ぶ低レイヤ](./12-23/fpga+risc-v+rtos.md) |
 | 12/24 | Htbru | 再帰定理を用いて自己複製プログラムを作る |
 | 12/25 | skybreaker | (仮)今年参加したセキュリティイベント(宇宙) |
 
