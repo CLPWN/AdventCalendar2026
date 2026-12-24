@@ -4,7 +4,7 @@
 | :--- | :---: | :---: |
 | 12/07 | SAYO | [エニグマはなぜ解読されたのか](./12-07/Advent_Calendar.md) |
 | 12/08 | すん | [eMudhra問題とAES暗号のCTF問題](./12-08/article.md) |
-| 12/09 | rentarou | ショルダーハック対策 |
+| 12/09 | rentarou | [ショルダーハッキング対策ボタン](./12-09/article.md) |
 | 12/10 | | [TypeScript型システムのチューリング完全性](./12-10/ts_turing_complite.md) |
 | 12/11 | | [情報セキュリティに関する事件と社会的影響](./12-11/advent_calendar.md) |
 | 12/12 | | [Pythonで理解するファジング入門：Blackbox から Greybox ファザーを自作してみた](./12-12/article.md) |
